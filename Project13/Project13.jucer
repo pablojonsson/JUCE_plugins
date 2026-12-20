@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <JUCERPROJECT id="Ob9fvG" name="Project13" projectType="audioplug" useAppConfig="0"
-              addUsingNamespaceToJuceHeader="0" jucerFormatVersion="1">
+              addUsingNamespaceToJuceHeader="0" jucerFormatVersion="1" cppLanguageStandard="20"
+              companyName="Pablo Jonsson">
   <MAINGROUP id="PLRJBz" name="Project13">
     <GROUP id="{C5D75DE8-967A-1D12-3F9F-41522C18D69F}" name="Source">
       <FILE id="vxjgxM" name="PluginProcessor.cpp" compile="1" resource="0"
@@ -34,8 +35,8 @@
   <EXPORTFORMATS>
     <VS2026 targetFolder="Builds/VisualStudio2026">
       <CONFIGURATIONS>
-        <CONFIGURATION isDebug="1" name="Debug" targetName="Project13"/>
-        <CONFIGURATION isDebug="0" name="Release" targetName="Project13"/>
+        <CONFIGURATION isDebug="1" name="Debug" targetName="Project13" extraCompilerFlags="/std:c++20"/>
+        <CONFIGURATION isDebug="0" name="Release" targetName="Project13" extraCompilerFlags="/std:c++20"/>
       </CONFIGURATIONS>
       <MODULEPATHS>
         <MODULEPATH id="juce_audio_basics" path="../JUCE/modules"/>
@@ -55,8 +56,8 @@
     </VS2026>
     <XCODE_MAC targetFolder="Builds/MacOSX">
       <CONFIGURATIONS>
-        <CONFIGURATION isDebug="1" name="Debug" targetName="Project13"/>
-        <CONFIGURATION isDebug="0" name="Release" targetName="Project13"/>
+        <CONFIGURATION isDebug="1" name="Debug" targetName="Project13" extraCompilerFlags="-std=c++2a"/>
+        <CONFIGURATION isDebug="0" name="Release" targetName="Project13" extraCompilerFlags="-std=c++2a"/>
       </CONFIGURATIONS>
       <MODULEPATHS>
         <MODULEPATH id="juce_audio_basics" path="../JUCE/modules"/>
